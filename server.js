@@ -88,7 +88,8 @@ const MODEL_MAPPING = {
   'glm-flash': 'z-ai/glm-5.3-flash',
   'm3.1': 'minimaxai/minimax-m3.1-flash',
   'kimi': 'moonshotai/kimi-k3.1-pro',
-  'mistral-large': 'mistralai/mistral-large-4-1t-a52b', // always the damn comma
+  'mistral-large': 'mistralai/mistral-large-4-1t-a52b',
+  'qwen': 'qwen/qwen4-35b-a3b' , // always the damn comma
 };
 
 // Used when an unrecognized alias is requested. Must point at a live model.
